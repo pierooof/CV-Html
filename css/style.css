@@ -356,6 +356,10 @@ a:hover {
     margin: 6px 4px 0;
 }
 
+.other-exp + .project {
+    margin-top: 12px;
+}
+
 .project-head {
     display: flex;
     flex-wrap: wrap;
@@ -444,7 +448,7 @@ a:hover {
 @media print {
     @page {
         size: A4;
-        margin: 8mm 10mm;
+        margin: 6mm 10mm;
     }
 
     /* El PDF siempre sale en claro, aunque la pantalla esté en oscuro */
@@ -466,7 +470,7 @@ a:hover {
         padding: 0;
         display: block;
         font-size: 10pt;
-        line-height: 1.4;
+        line-height: 1.35;
     }
 
     .no-print {
@@ -490,7 +494,7 @@ a:hover {
     }
 
     .sidebar {
-        flex: 0 0 62mm;
+        flex: 0 0 52mm;
         border-bottom: none;
         background: #f3f7f5;
         border-right: none;
@@ -598,7 +602,7 @@ a:hover {
     .project ul,
     .project p {
         font-size: 9pt;
-        margin-top: 4px;
+        margin-top: 2px;
     }
 
     /* Solo la demo muestra la URL; la del código ya está en el contacto */
@@ -633,6 +637,10 @@ a:hover {
     .other-exp {
         font-size: 8.5pt;
         margin: 2px 0 0;
+    }
+
+    .other-exp + .project {
+        margin-top: 8px;
     }
 
     .item ul,
